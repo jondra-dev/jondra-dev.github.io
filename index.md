@@ -117,7 +117,7 @@
 # Portfolio
 ### Software Engineer | Graphics Engineer | Games Engineer
 <div class="nav-pills">
-  <a href="./Resume_Jonathan_Draney.pdf" target="_blank">📄 Resume (PDF)</a>
+  <a href="./Resume_JonathanDraney.pdf" target="_blank">📄 Resume (PDF)</a>
   <a href="https://github.com/jondra-dev" target="_blank">GitHub</a>
   <a href="https://linkedin.com/in/jonathan-draney-715733430/" target="_blank">LinkedIn</a>
   <a href="mailto:jonathandraney@outlook.com">jonathandraney@outlook.com</a>
