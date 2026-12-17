@@ -127,7 +127,7 @@
 
 ## Featured Projects
 
-### [SHADER: Simple Hardware-Accelerated Deferred Engine and Renderer](./shader.md)
+### [SHADER: Simple Hardware Accelerated Deferred Engine and Renderer](./shader.md)
 *A custom C++/OpenGL graphics engine designed to contrast deferred and forward shading under dynamic lighting stress tests.*
 
 <p align="center">
