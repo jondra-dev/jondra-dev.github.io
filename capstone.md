@@ -157,7 +157,7 @@
 
 <figure style="text-align: center;">
   <img src="./img/audiomanager.png" width="45%" alt="Audio Manager Interface">
-  <figcaption><i>Custom Unity inspector interface exposing spatial blend curves, pitch variance, and distance attentuation parameters to sound designers.</i></figcaption>
+  <figcaption><i>Custom Unity inspector interface exposing spatial blend curves, pitch variance, and distance attenuation parameters to sound designers.</i></figcaption>
 </figure>
 
 ---
@@ -192,7 +192,7 @@ public bool allowAirAcceleration = true; // whether to allow the player to accel
 
 * **Build Master:** Served as Build Master across the full development cycle: managed semantic versioning, maintained internal distribution pipelines for playtesting, and packaged gold master builds for Steamworks deployment.
 * **Merge Conflict & Scene Recovery:** Resolved critical Git merge conflicts across Unity scene YAML files and vertical-slice data, restoring lost work by hand.
-* **Code Architecture & Styles:** Established project hierarchies across all disciplines; provided naming schema for whole team to follow for ease in searching and storing assets; encouraged the use of specific coding styles and design patterns.
+* **Code Architecture & Styles:** Established project hierarchies across all disciplines; provided naming schema for the whole team to follow for ease in searching and storing assets; encouraged the use of specific coding styles and design patterns.
 
 <div style="display: flex; gap: 16px; justify-content: center; align-items: flex-start; margin: 20px 0;">
   <figure style="flex: 1; text-align: center; margin: 0;">
